@@ -6,6 +6,9 @@ This calculator models annual traditional IRA withdrawals, required minimum
 distributions (RMDs), Roth conversions, and federal and state income taxes.
 The browser report includes a comparison with no Roth conversions.
 
+- [Visit the project site](https://thebrookhavengroup.github.io/ira/)
+- [Open the interactive calculator](https://thebrookhavengroup.github.io/ira/ira_browser.html)
+
 ## Browser version — no server required
 
 Open [ira_browser.html](ira_browser.html) directly in a modern browser (for
@@ -117,6 +120,13 @@ Table for RMDs. It assumes qualified Roth withdrawals and fully taxable
 traditional IRA funds. It does not model Social Security entitlement,
 claiming-age adjustments, COLA, Medicare deductions, Social Security taxes,
 itemized deductions, senior deductions, early-withdrawal penalties, or inflation.
+
+## Publishing
+
+GitHub Pages serves the root of `main`. The landing page is `index.html`, and
+`ira_browser.html` is the self-contained calculator. The `.nojekyll` file tells
+GitHub Pages to serve the static files directly. Push updates to `main` to
+publish them.
 
 ## Disclaimer
 

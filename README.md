@@ -11,9 +11,9 @@ The browser report includes a comparison with no Roth conversions.
 
 ## Browser version — no server required
 
-Open [ira_browser.html](ira_browser.html) directly in a modern browser.
-It is a single self-contained file: the input
-form, JavaScript calculations, tax rules, chart, and report are embedded.
+To run the calculator locally, open `ira_browser.html` in a modern browser.
+The self-contained file includes the input form, JavaScript calculations,
+tax rules, chart, and report.
 It works offline without a build step, server, or account.
 
 The browser projection includes every year from the starting age through

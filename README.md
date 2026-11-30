@@ -7,34 +7,26 @@ distributions (RMDs), Roth conversions, and federal and state income taxes.
 The browser report includes a comparison with no Roth conversions.
 
 - [Visit the project site](https://thebrookhavengroup.github.io/ira/)
-- [Open the interactive calculator](https://thebrookhavengroup.github.io/ira/ira_browser.html)
+- [Open the calculator](https://thebrookhavengroup.github.io/ira/ira_browser.html)
 
 ## Browser version — no server required
 
-Open [ira_browser.html](ira_browser.html) directly in a modern browser (for
-example, double-click the file). It is a single self-contained file: the input
+Open [ira_browser.html](ira_browser.html) directly in a modern browser.
+It is a single self-contained file: the input
 form, JavaScript calculations, tax rules, chart, and report are embedded.
 It works offline without a build step, server, or account.
-You can copy the file to another computer and open it there.
-
-The standalone calculator embeds The Brookhaven Group sponsor logo so branding
-works offline. The source image is retained in `assets/brookhaven-banner.png`.
 
 The browser projection includes every year from the starting age through
-**Expected Life Span**, which defaults to 100 and supports ages up to 120. Enter money in dollars and annual return as a percentage (`7` means 7%). Select
+**Expected Life Span**, which defaults to 100 and supports ages up to 120.
+Enter money in dollars and annual return as a percentage. Select
 **Calculate** to update the report; **Reset** restores the bundled inputs.
 The report includes the annual payout table, account-balance chart, comparison
-with no conversions, and a notice for any payout shortfall. Use **Download CSV**
-to export the calculated table in thousands or **Print report** to print/save a
-PDF through your browser.
+with no conversions, and a notice for any payout shortfall.
 
-The browser version implements the same withdrawal, conversion, RMD, and Roth
-payout rules described below. Account balances use integer cents. Choose any of
-the 50 states or D.C. Maryland is the default. The projection applies the same
+Choose any of the 50 states or D.C. Maryland is the default. The projection applies the same
 tax schedules to every projection year and treats IRA withdrawals and Roth
 conversions as ordinary income. Other annual ordinary income defaults to zero.
-Any amount entered counts as taxable cash toward each year’s payout. The model
-omits income-source adjustments and payroll and self-employment taxes.
+Any amount entered counts as taxable cash toward each year’s payout.
 
 The bundled 2026 federal and Maryland rules come from PolicyEngine US 2.90.4.
 Other states use the brackets and basic standard deductions from
@@ -49,9 +41,7 @@ labeled 2025 by the source.
 and applies validated updates for the current session. The update requires an
 internet connection and sends only a request for the public file. Calculations
 and financial inputs stay in the browser. The bundled tables work offline.
-Failed or invalid downloads leave the active tables in place. The refresh
-keeps the bundled Maryland standard deduction and exemptions and federal
-separate-filer brackets because the public file's assumptions differ.
+Failed or invalid downloads leave the active tables in place.
 
 Select **Optimize Roth conversion** to see a suggested fixed annual conversion
 amount, an explanation, and a comparison with the entered amount. Select

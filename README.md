@@ -7,11 +7,9 @@ distributions (RMDs), Roth conversions, and federal and state income taxes.
 The browser report includes a comparison with no Roth conversions.
 
 - [Visit the project site](https://thebrookhavengroup.github.io/ira/)
-- [Open the calculator](https://thebrookhavengroup.github.io/ira/ira_browser.html)
+- [Open the calculator](https://thebrookhavengroup.github.io/ira/ira.html)
 
-## Browser version — no server required
-
-To run the calculator locally, open `ira_browser.html` in a modern browser.
+To run the calculator locally, open `ira.html` in a modern browser.
 The self-contained file includes the input form, JavaScript calculations,
 tax rules, chart, and report.
 It works offline without a build step, server, or account.
@@ -114,7 +112,7 @@ itemized deductions, senior deductions, early-withdrawal penalties, or inflation
 ## Publishing
 
 GitHub Pages serves the root of `main`. The landing page is `index.html`, and
-`ira_browser.html` is the self-contained calculator. The `.nojekyll` file tells
+`ira.html` is the self-contained calculator. The `.nojekyll` file tells
 GitHub Pages to serve the static files directly. Push updates to `main` to
 publish them.
 

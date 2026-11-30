@@ -1,6 +1,6 @@
 # Repository guidance
 
-The IRA and Roth retirement projection is a single HTML file, `ira_browser.html`.
+The IRA and Roth retirement projection is a single HTML file, `ira.html`.
 It runs directly under `file://` with JavaScript and bundled data, without a build
 step, runtime dependencies, external scripts or fonts, or a server.
 

@@ -21,7 +21,7 @@ Enter money in dollars and annual return as a percentage. Select
 The report includes the annual payout table, account-balance chart, comparison
 with no conversions, and a notice for any payout shortfall.
 
-Choose any of the 50 states or D.C. Maryland is the default. The projection applies the same
+Choose any of the 50 states or D.C. The projection applies the same
 tax schedules to every projection year and treats IRA withdrawals and Roth
 conversions as ordinary income. Other annual ordinary income defaults to zero.
 Any amount entered counts as taxable cash toward each year’s payout.

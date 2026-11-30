@@ -7,9 +7,10 @@ step, runtime dependencies, external scripts or fonts, or a server.
 ## Project files and behavior
 
 - Use the embedded federal and state tax tables for offline use. The report
-  uses fixed 2026 federal rules for every projection year and shows the selected
-  state's source year. The optional tax-table refresh downloads public data
-  only when requested. Financial inputs stay on the device.
+  uses one set of tax rules for every projection year and shows the selected
+  state's source year. It starts with the bundled tables. The optional refresh
+  requests public tables for the device's current calendar year. Financial
+  inputs stay on the device.
 - Preserve The Brookhaven Group, LLC sponsor banner, logo, "Since 1991," and
   disclaimer. Keep the logo embedded for offline use.
 - Form amounts are in dollars. Return inputs are percentages, and bundled

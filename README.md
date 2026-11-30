@@ -26,19 +26,22 @@ tax schedules to every projection year and treats IRA withdrawals and Roth
 conversions as ordinary income. Other annual ordinary income defaults to zero.
 Any amount entered counts as taxable cash toward each year’s payout.
 
-The bundled 2026 federal and Maryland rules come from PolicyEngine US 2.90.4.
-Other states use the brackets and basic standard deductions from
+The bundled federal rules come from PolicyEngine US 2.90.4.
+State estimates use the brackets and basic standard deductions from
 [us-tax-engines](https://github.com/edyda99/us-tax-engines). These state
-estimates omit retirement-income exclusions, credits, local taxes, and special
-adjustments. They use single schedules for separate filers and joint schedules
+estimates omit personal exemptions, retirement-income exclusions, credits,
+local taxes, and special adjustments. They use single schedules for separate filers and joint schedules
 for qualifying surviving spouses. The calculator displays each selected
 state's source year. The bundled California, Nebraska, and Oklahoma tables are
 labeled 2025 by the source.
 
-**Check for updated tax tables** fetches the project's public 2026 JSON file
-and applies validated updates for the current session. The update requires an
-internet connection and sends only a request for the public file. Calculations
-and financial inputs stay in the browser. The bundled tables work offline.
+**Update tax tables** requests the public tax tables for the
+device’s current calendar year. A successful update applies the validated
+tables to every projection year for the current session. For newer tax years,
+federal brackets for married filing separately use half the joint thresholds.
+The update requires an internet connection and sends only a request for the
+public file. Calculations and financial inputs stay in the browser. The bundled
+tables work offline.
 Failed or invalid downloads leave the active tables in place.
 
 Select **Optimize Roth conversion** to see a suggested fixed annual conversion

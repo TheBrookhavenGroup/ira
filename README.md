@@ -9,7 +9,7 @@ The browser report includes a comparison with no Roth conversions.
 - [Visit the project site](https://thebrookhavengroup.github.io/ira/)
 - [Open the calculator](https://thebrookhavengroup.github.io/ira/ira.html)
 
-To run the calculator locally, open `ira.html` in a modern browser.
+The `ira.html` file is the projection calculator.
 The self-contained file includes the input form, JavaScript calculations,
 tax rules, chart, and report.
 It works offline without a build step, server, or account.

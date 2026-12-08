@@ -14,35 +14,33 @@ The self-contained file includes the input form, JavaScript calculations,
 tax rules, chart, and report.
 It works offline without a build step, server, or account.
 
-The browser projection includes every year from the starting age through
-**Expected Life Span**, which defaults to 100 and supports ages up to 120.
-Enter money in dollars and annual return as a percentage. Select
-**Calculate** to update the report; **Reset** restores the bundled inputs.
-The report includes the annual payout table, account-balance chart, comparison
+The browser projection includes every year from the starting age
+through **Expected Life Span**, which defaults to 100 and supports
+ages up to 120.  Enter money in dollars and annual return as a
+percentage. Select **Calculate** to update the report.  The report
+includes the annual payout table, account-balance chart, comparison
 with no conversions, and a notice for any payout shortfall.
 
 Choose any of the 50 states or D.C. The projection applies the same
 tax schedules to every projection year and treats IRA withdrawals and Roth
-conversions as ordinary income. Other annual ordinary income defaults to zero.
-Any amount entered counts as taxable cash toward each year’s payout.
+conversions as ordinary income.
 
-The bundled federal rules come from PolicyEngine US 2.90.4.
-State estimates use the brackets and basic standard deductions from
-[us-tax-engines](https://github.com/edyda99/us-tax-engines). These state
-estimates omit personal exemptions, retirement-income exclusions, credits,
-local taxes, and special adjustments. They use single schedules for separate filers and joint schedules
-for qualifying surviving spouses. The calculator displays each selected
-state's source year. The bundled California, Nebraska, and Oklahoma tables are
-labeled 2025 by the source.
+Federal tax rules come from PolicyEngine US 2.90.4.  State estimates
+use the brackets and basic standard deductions from
+[us-tax-engines](https://github.com/edyda99/us-tax-engines). These
+state estimates omit personal exemptions, retirement-income
+exclusions, credits, local taxes, and special adjustments. They use
+single schedules for separate filers and joint schedules for
+qualifying surviving spouses. The calculator displays each selected
+state's source year. The California, Nebraska, and Oklahoma
+tables are labeled 2025 by the source.
 
 **Update tax tables** requests the public tax tables for the
 device’s current calendar year. A successful update applies the validated
 tables to every projection year for the current session. For newer tax years,
 federal brackets for married filing separately use half the joint thresholds.
-The update requires an internet connection and sends only a request for the
-public file. Calculations and financial inputs stay in the browser. The bundled
-tables work offline.
-Failed or invalid downloads leave the active tables in place.
+The update requires an internet connection and sends only a request for
+public data files, it does not send user inputs.
 
 Select **Optimize Roth conversion** to see a suggested fixed annual conversion
 amount, an explanation, and a comparison with the entered amount. Select
@@ -50,20 +48,16 @@ amount, an explanation, and a comparison with the entered amount. Select
 projections with the same total unmet payout, it favors the highest ending
 after-tax balance. The comparison shows both the estimated future tax and
 the after-tax value. Both accounts continue to grow at the entered annual
-return for ten years after the projection. Level year-end traditional IRA
-withdrawals include growth, with a final adjustment for rounding. The estimate
+return for ten years after the projection. The estimate
 holds other ordinary income and tax rules constant and withholds the
 additional federal and state income tax attributable to each withdrawal. The
 after-tax value adds the net withdrawals to the tax-free Roth balance at the
 end of the ten years. It assumes no reinvestment of withdrawn cash and no
-separate RMD schedule during that period. The optimizer uses a sampled search
-with local refinement.
-
-Reset restores the defaults bundled with the HTML. The default Social Security
-benefit is $4,000 per month beginning at age 67. The calculator counts a full
-year of benefits at the selected start age and keeps the amount constant.
-To change the bundled defaults, edit the `default-inputs` JSON block in the HTML.
-Its `annual_return` value uses a decimal rate (for example, `0.07` means 7%).
+separate RMD schedule during that period. The optimizer is a grid search with iterative refinement algorithm.   To choose an amount, the optimizer
+tests conversion amounts spaced across the feasible range, adds extra samples
+near zero, then tests progressively finer amounts around the strongest
+candidates. It recommends the best amount it evaluated, so the result is an
+estimate and may not be the exact best amount among every possible value.
 
 ## Annual calculation
 
